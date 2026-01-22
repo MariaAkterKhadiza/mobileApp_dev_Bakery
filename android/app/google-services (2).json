@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "376890317104",
+    "project_id": "bakeryance-app",
+    "storage_bucket": "bakeryance-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376890317104:android:b1d41379d869d0a4bb90f5",
+        "android_client_info": {
+          "package_name": "com.example.mariaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrF1GBWo1f97WoN-_egeEIw72zpidBOPE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
